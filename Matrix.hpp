@@ -20,6 +20,7 @@ class Matrix{
 
 	public:
 		Matrix();
+		~Matrix();
 
 		int M_type();
 

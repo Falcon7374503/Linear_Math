@@ -13,6 +13,7 @@ class Calculate{
 	
 	public:
 		Calculate();
+		~Calculate();
 
 		void Store_Matrix(Matrix Matrix_input);
 

@@ -33,6 +33,9 @@ using namespace std;
 		
 	}
 
+	Matrix::~Matrix() {
+	}
+
 	void Matrix::setlist_index(int val){ // Sets the index of the matrix in the linked list. Used as a sign post.
 		list_index = val;
 	}

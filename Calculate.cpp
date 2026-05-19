@@ -9,6 +9,16 @@ using namespace std;
 		index = 0;
 	}
 	
+	Calculate::~Calculate() {
+    Matrix* current = head;  
+
+    while (current != nullptr) {
+        next = current->getNext();
+        delete current;
+        current = next;
+    	}
+	}
+
 	void Calculate::Store_Matrix(Matrix Matrix_input){ // Stores a matrix to the linked list. Returns a 
 
 		if (head == nullptr){ // If the list is empty, set the head to the new matrix and return
