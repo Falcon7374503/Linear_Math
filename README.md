@@ -14,5 +14,10 @@ Instructions:
 
     Option 3 Allows the user to pick a number by index and store that value for later
 
-    Option 4 Takes a Matrix and row reduces it perfectly.
+    Option 4 Takes a Matrix and row reduces it mostly perfectly.
         Disclaimer: These matrices have been carefully chosen so that they row reduce perfectly without fractions. If I were to do this again, I would code a better solution that can handle decimal numbers. I unfortunately ran out of time for that.
+    Option 5 Allows the user to pick two matrices
+
+    Option 6 Adds two matrices together
+
+    Option 9 is an automated test result that is hard coded and runs most of the options.
